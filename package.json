@@ -17,7 +17,7 @@
         "@azure/msal-browser": "^5.31.2",
         "@element-plus/icons-vue": "^2.3.1",
         "dayjs": "^1.11.23",
-        "element-plus": "^2.14.9",
+        "element-plus": "^2.14.10",
         "highlight.js": "^11.13.0",
         "markdown-it": "^15.1.0",
         "spark-md5": "^3.0.2",
