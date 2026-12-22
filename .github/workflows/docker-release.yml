@@ -12,6 +12,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
 
     steps:
       - uses: actions/checkout@v7.0.1
@@ -23,6 +25,9 @@ jobs:
 
     runs-on: ubuntu-latest
     if: github.event_name == 'push'
+    permissions:
+      contents: read
+      packages: write # push to the GitHub package registry
 
     steps:
       - uses: actions/checkout@v7.0.1
